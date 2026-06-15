@@ -3,20 +3,20 @@
 Aplicativo Flutter de gamificação da cidadania ativa. Os usuários recebem missões sociais hiperlocais — entregas solidárias, coleta de recicláveis, mutirões comunitários — ganham XP, BRL e tokens, e evoluem dentro de uma tribo do bairro.
 
 **Projeto acadêmico — PBL 4 | FIAP 2026**  
-Renan Kaique · RM 555833 | Matheus Eduardo · RM 558232
+Renan Kaique · RM 555833
 
 ---
 
 ## Stack
 
-| Camada | Tecnologia |
-|---|---|
-| Framework | Flutter 3 (Dart 3) |
-| Estado | Provider (`ChangeNotifier`) |
-| Banco de dados | Cloud Firestore (com fallback em memória) |
+| Camada             | Tecnologia                                             |
+| ------------------ | ------------------------------------------------------ |
+| Framework          | Flutter 3 (Dart 3)                                     |
+| Estado             | Provider (`ChangeNotifier`)                            |
+| Banco de dados     | Cloud Firestore (com fallback em memória)              |
 | Push notifications | Firebase Cloud Messaging + flutter_local_notifications |
-| Mapas | Google Maps Flutter |
-| APIs externas | Open-Meteo (clima) · ViaCEP (CEP) |
+| Mapas              | Google Maps Flutter                                    |
+| APIs externas      | Open-Meteo (clima) · ViaCEP (CEP)                      |
 
 ---
 
@@ -94,6 +94,7 @@ Isso demonstra o requisito do PBL 4 — Parte 6 mesmo sem servidor configurado.
 ## iOS (informativo)
 
 Para habilitar push no iOS:
+
 1. Xcode → **Signing & Capabilities** → **Push Notifications**
 2. Xcode → **Background Modes** → **Remote notifications**
 3. Firebase Console → **Project Settings → Cloud Messaging → Apple app** → faça upload da APNs Authentication Key `.p8` (gerada no Apple Developer Portal).
@@ -119,9 +120,9 @@ lib/
 
 ## Web services integrados
 
-| Serviço | Uso |
-|---|---|
-| **Cloud Firestore** | Persistência de missões na nuvem |
-| **Open-Meteo** | Clima atual exibido na tela de mapa |
-| **ViaCEP** | Resolução de endereço por CEP na criação de missão |
-| **Firebase Cloud Messaging** | Notificações push (PBL 4 — Parte 6) |
+| Serviço                      | Uso                                                |
+| ---------------------------- | -------------------------------------------------- |
+| **Cloud Firestore**          | Persistência de missões na nuvem                   |
+| **Open-Meteo**               | Clima atual exibido na tela de mapa                |
+| **ViaCEP**                   | Resolução de endereço por CEP na criação de missão |
+| **Firebase Cloud Messaging** | Notificações push (PBL 4 — Parte 6)                |
